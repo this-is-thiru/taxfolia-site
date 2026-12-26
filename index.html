@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taxfolia: your investments and tax, in one place</title>
+<meta name="description" content="Taxfolia is coming soon. See what you own, what you gained and the tax on it, in one place.">
+<meta name="theme-color" content="#101211">
+<meta property="og:title" content="Taxfolia, coming soon">
+<meta property="og:description" content="Your investments and tax, in one place.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2234%22%20height%3D%2234%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%229%22%20fill%3D%22%230c7a5f%22%2F%3E%3Cpath%20d%3D%22M16%2026V9%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M16%2014C17%208.5%2021%206.500%2026%207C26%2012%2022%2015%2016%2014Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M16%2021C15%2015.500%2011%2013.500%206%2014C6%2019%2010%2022%2016%2021Z%22%20fill%3D%22%23a7f0d8%22%2F%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:#101211;color:#f3f5f4;font:400 17px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+.bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.bg:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#2b302e 1px,transparent 1px),linear-gradient(90deg,#2b302e 1px,transparent 1px);background-size:56px 56px;opacity:.4;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 40%,#000 15%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 60% 40%,#000 15%,transparent 75%)}
+.bg:after{content:"";position:absolute;width:900px;height:900px;right:-180px;top:-220px;background:radial-gradient(circle,rgba(16,163,127,.24),transparent 62%)}
+.wrap{position:relative;max-width:1180px;margin:0 auto;padding:28px 32px 36px;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:700;letter-spacing:-.02em}
+main{flex:1;display:grid;grid-template-columns:1.08fr 1fr;gap:48px;align-items:center;padding:32px 0}
+.soon{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border-radius:99px;border:1px solid rgba(52,211,166,.35);background:rgba(16,163,127,.12);color:#7fe6c6;font-size:14px;font-weight:600}
+.soon i{width:8px;height:8px;border-radius:50%;background:#34d3a6;animation:p 2.4s ease-in-out infinite}
+h1{font-size:clamp(40px,5.6vw,70px);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:22px 0 20px;text-wrap:balance}
+h1 span{display:inline-block;background:linear-gradient(95deg,#34d3a6,#a7f0d8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#b4bcb8;font-size:19px;max-width:34em;text-wrap:pretty}
+svg.tree{width:100%;height:auto;display:block;overflow:visible}
+.tree text{font-size:19px;font-weight:650;fill:#fff}
+.lf{animation:g .8s calc(.25s + var(--i)*.13s) cubic-bezier(.16,1,.3,1) both}
+.stem{stroke-dasharray:1;animation:d 1.3s ease-out both}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+li{padding:20px 22px;border-radius:18px;background:rgba(35,39,37,.72);border:1px solid rgba(255,255,255,.08)}
+li b{display:block;font-size:17px;margin-bottom:4px}
+li span{color:#b4bcb8;font-size:15px;line-height:1.5;display:block}
+footer{margin-top:28px;color:#929b97;font-size:14px}
+@keyframes p{50%{opacity:.35}}
+@keyframes g{from{opacity:0;transform:translateY(14px)}}
+@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:860px){.wrap{padding:20px 20px 28px}main{grid-template-columns:1fr;gap:28px;padding:36px 0 32px}h1{font-size:clamp(38px,11vw,56px)}.sub{font-size:17px}svg.tree{max-width:440px;margin:0 auto}ul{grid-template-columns:1fr;gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="wrap">
+<header><svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0c7a5f"/><path d="M16 26V9" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M16 14C17 8.5 21 6.500 26 7C26 12 22 15 16 14Z" fill="#fff"/><path d="M16 21C15 15.500 11 13.500 6 14C6 19 10 22 16 21Z" fill="#a7f0d8"/></svg>Taxfolia</header>
+<main>
+<div>
+<p class="soon"><i></i>Coming soon</p>
+<h1>Your investments and tax, <span>in one place.</span></h1>
+<p class="sub">See what you own, what you gained and the tax on it. Made for people who invest in India.</p>
+</div>
+<svg class="tree" viewBox="0 0 480 520" role="img" aria-label="A plant with six leaves: shares, mutual funds, ETFs, bonds, gold and property. All of them grow from one stem: your tax.">
+<defs><linearGradient id="g0"><stop stop-color="#0a5f4b"/><stop offset="1" stop-color="#0f8a6b"/></linearGradient><linearGradient id="g1"><stop stop-color="#0b6b54"/><stop offset="1" stop-color="#128f70"/></linearGradient><linearGradient id="g2"><stop stop-color="#0c7a5f"/><stop offset="1" stop-color="#14906f"/></linearGradient></defs>
+<path class="stem" pathLength="1" d="M240 470C232 380 248 300 240 220C236 160 242 110 240 40" fill="none" stroke="#34d3a6" stroke-width="5" stroke-linecap="round"/>
+<g class="lf" style="--i:0"><g transform="translate(240 396) scale(1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g0)"/></g><text x="338" y="374" text-anchor="middle">Shares</text></g><g class="lf" style="--i:1"><g transform="translate(240 346) scale(-1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g0)"/></g><text x="142" y="324" text-anchor="middle">Mutual funds</text></g><g class="lf" style="--i:2"><g transform="translate(240 276) scale(1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g1)"/></g><text x="338" y="254" text-anchor="middle">ETFs</text></g><g class="lf" style="--i:3"><g transform="translate(240 226) scale(-1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g1)"/></g><text x="142" y="204" text-anchor="middle">Bonds</text></g><g class="lf" style="--i:4"><g transform="translate(240 156) scale(1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g2)"/></g><text x="338" y="134" text-anchor="middle">Gold</text></g><g class="lf" style="--i:5"><g transform="translate(240 106) scale(-1 1) rotate(-14) scale(1.04 1.2)"><path d="M0 0C26-46 118-58 196-16C146 40 48 44 0 0Z" fill="url(#g2)"/></g><text x="142" y="84" text-anchor="middle">Property</text></g>
+<rect x="128" y="462" width="224" height="50" rx="25" fill="#17201d" stroke="#34d3a6" stroke-opacity=".5"/><text x="240" y="493.500" text-anchor="middle">The tax on all of it</text>
+</svg>
+</main>
+<ul>
+<li><b>Bring your trades</b><span>Add the trade files from your brokers.</span></li>
+<li><b>See your real gains</b><span>What you made or lost, with charges counted.</span></li>
+<li><b>Plan your tax</b><span>Know where you stand before 31 March.</span></li>
+</ul>
+<footer>© 2026 Taxfolia</footer>
+</div>
+</body>
+</html>
